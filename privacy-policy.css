@@ -108,8 +108,7 @@ footer { background: var(--bg-2); border-top: 1px solid var(--line); font-size: 
 .prose li { margin-bottom: .6em; }
 .prose li > ol { margin-top: .6em; }
 .prose strong { color: var(--ink); font-weight: 600; }
-.prose a { color: var(--accent-text); text-decoration: none; }
-.prose a:hover { text-decoration: underline; }
+.prose a { color: var(--accent-text); text-decoration: underline; text-underline-offset: 2px; }
 .effective { display: inline-block; background: var(--bg-2); border-radius: 980px; padding: 6px 16px; font-size: 14px; margin-bottom: 1.6em !important; }
 @media (max-width: 900px) {
   .nav-inner { height: auto; flex-wrap: wrap; gap: 0 12px; padding-top: 6px; padding-bottom: 0; }
