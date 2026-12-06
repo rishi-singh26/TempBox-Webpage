@@ -1,11 +1,3 @@
-// Reveal the hero image only once it has fully loaded; its box is already reserved by aspect-ratio.
-(function () {
-  var box = document.getElementById('shot'), img = document.getElementById('shotImg');
-  function done() { box.classList.add('loaded'); }
-  if (img.complete && img.naturalWidth) done();
-  else { img.addEventListener('load', done); img.addEventListener('error', done); }
-})();
-
 // Scroll reveal
 (function () {
   var els = document.querySelectorAll('.rv');
